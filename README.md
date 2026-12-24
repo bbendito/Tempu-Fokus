@@ -2,6 +2,8 @@
 
 > **Scheduled Single App Mode (Android Kiosk Launcher)** — available in **Tetun**, **Bahasa Indonesia**, and **English**.
 
+![description](https://github.com/bbendito/Tempu-Fokus/blob/68687764a6a6258cd56f63b15086ffc152987700/feature.png)
+
 ---
 
 ## English
