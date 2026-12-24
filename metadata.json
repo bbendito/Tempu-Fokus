@@ -1,0 +1,6 @@
+{
+  "name": "Tempu Fokus",
+  "description": "Android Kiosk Launcher ho oráriu aplikasaun ida (Tetun & Indonesia) — proteje husi botaun Home, PIN Admin, no lista aplikasaun telemóvel nian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

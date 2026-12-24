@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Tempu Fokus</string>
+    <string name="app_subtitle">Modu Aplikasaun Ida • Single App Mode</string>
+    <string name="accessibility_service_label">Tempu Fokus</string>
+    <string name="accessibility_service_description">Blokeia Home, Tab Barak (Recents), Notifikasaun, no troka aplikasaun durante Modu Kiosk ativu / Memblokir Home, Recents, panel Notifikasi, dan perpindahan aplikasi saat Mode Kiosk aktif. Tempu Fokus la lee konteúdu ekran ka dadus privadu.</string>
+</resources>
